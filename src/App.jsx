@@ -105,7 +105,7 @@ export default function App() {
         {/* 헤더 섹션 */}
         <div className="text-center space-y-2">
           <h1 className="text-3xl font-bold tracking-tight text-gray-900">
-            인생네컷 콜라주
+            네컷 콜라주
           </h1>
           <p className="text-gray-500 text-sm">
             사진을 업로드하고 간편하게 합쳐보세요!
